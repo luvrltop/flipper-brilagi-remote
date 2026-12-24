@@ -1,0 +1,4 @@
+my_remote.h
+dist/
+.ufbt/
+.vscode/

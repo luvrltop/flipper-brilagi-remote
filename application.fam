@@ -1,0 +1,10 @@
+App(
+    appid="brilagi_remote",
+    name="Brilagi Remote",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="brilagi_remote_app",
+    requires=["gui"],
+    stack_size=4 * 1024,
+    fap_category="Bluetooth",
+    fap_version="0.1",
+)
