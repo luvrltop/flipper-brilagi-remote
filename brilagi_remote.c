@@ -126,7 +126,7 @@ static void draw_callback(Canvas* canvas, void* context) {
     furi_hal_rtc_get_datetime(&now);
     snprintf(text, sizeof(text), "%02u:%02u", now.hour, now.minute);
     canvas_set_font(canvas, FontPrimary);
-    canvas_draw_str(canvas, 0, 9, app->timer_page ? "Timer" : "Lamp Remote");
+    canvas_draw_str(canvas, 0, 9, app->timer_page ? "Timer" : "Brilagi Remote");
     canvas_draw_str_aligned(canvas, 126, 9, AlignRight, AlignBottom, text);
     canvas_set_font(canvas, FontSecondary);
 
